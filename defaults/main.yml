@@ -1,6 +1,6 @@
 ---
 # defaults file for kubeshark
-kubeshark_ver: 52.10.3
+kubeshark_ver: 53.6.0
 kubeshark_mirror: https://github.com/kubeshark/kubeshark/releases/download
 kubeshark_arch_map:
   aarch64: arm64
@@ -190,3 +190,111 @@ kubeshark_checksums:
     linux_amd64: sha256:1ce53ceda95fcc6f2bcdbc0b0e65e3d489c0ccb50217e1a180ed58ce169ec0c5
     # https://github.com/kubeshark/kubeshark/releases/download/v52.10.3/kubeshark_linux_arm64.sha256
     linux_arm64: sha256:69a876ea94c27b231814889433d3b8781ec5ee6baaef96b9b181bd2bb952187a
+  '52.11.0':
+    # https://github.com/kubeshark/kubeshark/releases/download/v52.11.0/kubeshark_darwin_amd64.sha256
+    darwin_amd64: sha256:d3036d8e5ba22ddc812ce13ee8f3ba0bb4eec3b36e159814bc9e810f55b32ea8
+    # https://github.com/kubeshark/kubeshark/releases/download/v52.11.0/kubeshark_darwin_arm64.sha256
+    darwin_arm64: sha256:c4d73a371bbc3fa003139ea55b5867f57763c15efcd53899e6d2f5cd57eb0d2a
+    # https://github.com/kubeshark/kubeshark/releases/download/v52.11.0/kubeshark_linux_amd64.sha256
+    linux_amd64: sha256:a957cb42758fcc371893c679a81c6fad086bfce8be899a3aa31181f24cf1ea19
+    # https://github.com/kubeshark/kubeshark/releases/download/v52.11.0/kubeshark_linux_arm64.sha256
+    linux_arm64: sha256:d83c9d8de5977c2725cd856baa13593744819c4755a8b3d803ca28e9130b21c7
+  '52.11.7':
+    # https://github.com/kubeshark/kubeshark/releases/download/v52.11.7/kubeshark_darwin_amd64.sha256
+    darwin_amd64: sha256:61afd3fb2bb74908b7929e72e749b28a3634ca0585b4e759ca6e4cef8e28d161
+    # https://github.com/kubeshark/kubeshark/releases/download/v52.11.7/kubeshark_darwin_arm64.sha256
+    darwin_arm64: sha256:512742f85df20651eeb5ac3d8eff8dcf8374078a1f0421cf869af24a19e2966e
+    # https://github.com/kubeshark/kubeshark/releases/download/v52.11.7/kubeshark_linux_amd64.sha256
+    linux_amd64: sha256:73ffa5bd4afb4d64676d60f9aa3c8293ef78a505c9540cd0b27f08ba4bc4e183
+    # https://github.com/kubeshark/kubeshark/releases/download/v52.11.7/kubeshark_linux_arm64.sha256
+    linux_arm64: sha256:f0caed38e2a3f7f62d5c46a795939a962b98aa149a1b4acd93fab0f5227d8af7
+  '52.12.0':
+    # https://github.com/kubeshark/kubeshark/releases/download/v52.12.0/kubeshark_darwin_amd64.sha256
+    darwin_amd64: sha256:8e974da830fd30399925c956033db614f30def0cc43858048ee4177f41b1d636
+    # https://github.com/kubeshark/kubeshark/releases/download/v52.12.0/kubeshark_darwin_arm64.sha256
+    darwin_arm64: sha256:544155b713e6b84a3cf0bac9db403740fbb52bd66c3beba1d53c51b83f57c766
+    # https://github.com/kubeshark/kubeshark/releases/download/v52.12.0/kubeshark_linux_amd64.sha256
+    linux_amd64: sha256:2d7696f525c154840961d32fac9e3e05aa6ff8f7882a20682d497b57b3f8ef5c
+    # https://github.com/kubeshark/kubeshark/releases/download/v52.12.0/kubeshark_linux_arm64.sha256
+    linux_arm64: sha256:d80d0395373711766ac3643ecbc89c0c839027d9e24c79d4f6eda8c50c6a3766
+  '53.1.0':
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.1.0/kubeshark_darwin_amd64.sha256
+    darwin_amd64: sha256:e5dbfef92083cbfaa0a64ffce82ffdd0adbb2d17cd2126436e9e0ff9a130e855
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.1.0/kubeshark_darwin_arm64.sha256
+    darwin_arm64: sha256:056e179158fa061b111b4c2e35bc7fbd453e0c24a3f6e7ad7a8bfac8f8b483c3
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.1.0/kubeshark_linux_amd64.sha256
+    linux_amd64: sha256:48c14759e6e7165241d3cb5a87223a55eb861abf0bb9371d538f34787341356e
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.1.0/kubeshark_linux_arm64.sha256
+    linux_arm64: sha256:4e1556c45b51c799420b0d9d47a4ca2bed9e2aec167079a287c037028c3521df
+  '53.2.0':
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.2.0/kubeshark_darwin_amd64.sha256
+    darwin_amd64: sha256:d01f713836532c3588cf08bd49c98021c0a8f1efc9061cafa52d60cac9d0dfc2
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.2.0/kubeshark_darwin_arm64.sha256
+    darwin_arm64: sha256:7d4e1d8b43229b9c44308b97972a2774ce58930954348a64937a139c2a0f093a
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.2.0/kubeshark_linux_amd64.sha256
+    linux_amd64: sha256:498cbe32fe07f1b51d9e9c62d3e8c06c751bca2a0bcf4c8ae2a149e219578f9b
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.2.0/kubeshark_linux_arm64.sha256
+    linux_arm64: sha256:14ead8c433d0038a79ef85059ad91139e71556c2e23621c1c7a2423eaed6d297
+  '53.2.2':
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.2.2/kubeshark_darwin_amd64.sha256
+    darwin_amd64: sha256:938bc37e36fd2138624af5b58ccfcda6f6516c24537010f83c943546f0fc2e2a
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.2.2/kubeshark_darwin_arm64.sha256
+    darwin_arm64: sha256:4977541b004cf8b975b81bad1756c06ce5ad3952947466c0e3b795ad27a4cece
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.2.2/kubeshark_linux_amd64.sha256
+    linux_amd64: sha256:ece24817dfe464e6d31131f99e1d8594cf61d9f9cd08352626ba1132a6ac9d3a
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.2.2/kubeshark_linux_arm64.sha256
+    linux_arm64: sha256:adaf1f954d7bcf123fe237464fca13e2238daaf4d77ba1e092055ac3fa9f4d00
+  '53.2.3':
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.2.3/kubeshark_darwin_amd64.sha256
+    darwin_amd64: sha256:3a571aad842919dc9839e0b6219565e0f46c1574241ec5dbc8cbdf88cf5b641b
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.2.3/kubeshark_darwin_arm64.sha256
+    darwin_arm64: sha256:54e6a0c1b01c3488f0dd9cc53a2ba18d7fbc8de9ce6c3a0995c8ab37cc222eee
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.2.3/kubeshark_linux_amd64.sha256
+    linux_amd64: sha256:606a5b47eff22d8d74512d6e2dc8e865d9058de56f2846e00e986acac628cf86
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.2.3/kubeshark_linux_arm64.sha256
+    linux_arm64: sha256:eeeb5d640a39bc0c9623e0524b04041298a0b57e999914e2e6518bd11b08aba8
+  '53.2.5':
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.2.5/kubeshark_darwin_amd64.sha256
+    darwin_amd64: sha256:dac8fbe4941d0a4b1f3ef2742bf77293a05fad39bdb81ac01b04d7d32dd1cca6
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.2.5/kubeshark_darwin_arm64.sha256
+    darwin_arm64: sha256:9f01ce99a9f1ac1a72ec95b46720d50f28778a83544007be9f2e4bafd5501d03
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.2.5/kubeshark_linux_amd64.sha256
+    linux_amd64: sha256:cd4b5d418f351542e2274645da6a4bb2398d9f2082646f71cd3f48a8cf7c3cf3
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.2.5/kubeshark_linux_arm64.sha256
+    linux_arm64: sha256:c6ea49bb9f020ca067afb36bd906649610363e41b3444bbcd14290b54fddc1c9
+  '53.3.0':
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.3.0/kubeshark_darwin_amd64.sha256
+    darwin_amd64: sha256:df30804004fae4ae31f144d369730f6a46620b5de75e3a7b4e573015c9b9047e
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.3.0/kubeshark_darwin_arm64.sha256
+    darwin_arm64: sha256:62c3b7e778bd7ddeae0d88508ec3d18b7c28698190ee4fa5eb3c7f4b5a701c80
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.3.0/kubeshark_linux_amd64.sha256
+    linux_amd64: sha256:4e1715b92f2a3c4a63a80e1cc31a51ce43d93b9e0b18bf3968730e5ac678e23e
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.3.0/kubeshark_linux_arm64.sha256
+    linux_arm64: sha256:fc5d6f7dbcdd9a7b36f436ce1da0d2288f2be8bcff9ef5a4abe3ac1c6e9ca669
+  '53.4.0':
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.4.0/kubeshark_darwin_amd64.sha256
+    darwin_amd64: sha256:84f746534a58db3253b9ed76b85ff7a9f63704c2b475f4c3376669324cc0cba3
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.4.0/kubeshark_darwin_arm64.sha256
+    darwin_arm64: sha256:2dac606da8ee4267fc30c052736b6d5840a9f1e7575905b123fd2b4861137fed
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.4.0/kubeshark_linux_amd64.sha256
+    linux_amd64: sha256:ef604fe6733692371c879abe21b20f2fe5a4f4e27a0a76b5eacdf7fe9ab62bf2
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.4.0/kubeshark_linux_arm64.sha256
+    linux_arm64: sha256:60916060b65375af5e28ca846dd3709986fc65f29beb0d20b62f772a8f6097e9
+  '53.5.0':
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.5.0/kubeshark_darwin_amd64.sha256
+    darwin_amd64: sha256:6526fcf9d00df66b7712758d618b5d9aae57941ed77137e54c5eedfcb59b25ad
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.5.0/kubeshark_darwin_arm64.sha256
+    darwin_arm64: sha256:d196a065efa0602c7f73485b3b0ecb4b12a18ec5597d07d3ea1a1eaeebb856fc
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.5.0/kubeshark_linux_amd64.sha256
+    linux_amd64: sha256:092b9f5067a9281d8cbb81f7fcbb4cef663485094b0ab3840fe96fb30b48fa14
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.5.0/kubeshark_linux_arm64.sha256
+    linux_arm64: sha256:fe430036554918f0b133fdf2b7ce1bbc3e9c5c8ed871ef9e9a1b36ff8bf5d990
+  '53.6.0':
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/kubeshark_darwin_amd64.sha256
+    darwin_amd64: sha256:72cec0a3a7e439304a34973d1bbddd54e7c1171019e6c71afb69c5069b9663f0
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/kubeshark_darwin_arm64.sha256
+    darwin_arm64: sha256:aac4f21a1ddf8a3c2e7f5a353553d982ea1b004767256bf132ff568b344f9126
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/kubeshark_linux_amd64.sha256
+    linux_amd64: sha256:c805fe70335ea9f4d1da6e2fe061541dfd727baeede1075981da178d6c80b537
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/kubeshark_linux_arm64.sha256
+    linux_arm64: sha256:5afdd92e413d2a11b4fbdc0d20ded4013cd74770fbb038103be7154f9cc3826e
