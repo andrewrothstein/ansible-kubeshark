@@ -36,6 +36,6 @@ dl_ver()
     dl "$ver" linux arm64
 }
 
-for v in "${@:-53.6.0}"; do
+for v in "${@:-53.7.0}"; do
     dl_ver "$v"
 done

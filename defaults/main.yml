@@ -1,6 +1,6 @@
 ---
 # defaults file for kubeshark
-kubeshark_ver: 53.6.0
+kubeshark_ver: 53.7.0
 kubeshark_mirror: https://github.com/kubeshark/kubeshark/releases/download
 kubeshark_arch_map:
   aarch64: arm64
@@ -298,3 +298,12 @@ kubeshark_checksums:
     linux_amd64: sha256:c805fe70335ea9f4d1da6e2fe061541dfd727baeede1075981da178d6c80b537
     # https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/kubeshark_linux_arm64.sha256
     linux_arm64: sha256:5afdd92e413d2a11b4fbdc0d20ded4013cd74770fbb038103be7154f9cc3826e
+  '53.7.0':
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark_darwin_amd64.sha256
+    darwin_amd64: sha256:ae06202f327f94b7bbe6ffdb524f1eed23209523eaba269396e2d7c0e03d5437
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark_darwin_arm64.sha256
+    darwin_arm64: sha256:ff7bfa7684823870d26033870594850e689ce7e2a8ecc1c5d64cd3403e55bfcd
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark_linux_amd64.sha256
+    linux_amd64: sha256:6c49e7043aa93259560b71227da672a6d81ef219193cec512d713db544eddae0
+    # https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark_linux_arm64.sha256
+    linux_arm64: sha256:9cd151ceb08fc4a2ead89dd607fb0442d051aca600a0079f4887f267db852c1b
